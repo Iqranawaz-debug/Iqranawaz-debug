@@ -1,6 +1,6 @@
 <!-- ═══════════════════ HEADER ═══════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:E100FF,100:00C9FF&height=220&section=header&text=Iqra%20Nawaz&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20%26%20AI%20Engineer%20%E2%9C%A6%20LLMs%20%C2%B7%20RAG%20%C2%B7%20AI%20Agents&descAlignY=60&descSize=18" width="100%"/>
+  <img src="assets/banner.svg" width="100%" alt="Iqra Nawaz, Data Scientist and AI Engineer"/>
 </p>
 
 <p align="center">
@@ -184,5 +184,5 @@ I'm **Iqra**, a **Data Scientist & AI Engineer** from Karachi. I build end to en
 
 <!-- ═══════════════════ FOOTER ═══════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:E100FF,100:7F00FF&height=120&section=footer" width="100%"/>
+  <img src="assets/footer.svg" width="100%" alt=""/>
 </p>

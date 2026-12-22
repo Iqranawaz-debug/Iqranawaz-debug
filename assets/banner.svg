@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7F00FF"/><stop offset="0.5" stop-color="#E100FF"/><stop offset="1" stop-color="#00C9FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0H1200V190C1050 240 900 150 750 185S450 250 300 205 100 170 0 210Z" fill="url(#g)"/>
+  <path d="M0 0H1200V170C1040 215 880 135 720 165S430 230 280 190 90 150 0 185Z" fill="#ffffff" opacity="0.08"/>
+  <text x="600" y="105" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-1">Iqra Nawaz</text>
+  <text x="600" y="152" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" opacity="0.92">Data Scientist &amp; AI Engineer  ✦  LLMs · RAG · AI Agents</text>
+</svg>
