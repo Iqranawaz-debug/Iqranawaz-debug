@@ -159,10 +159,6 @@ I'm **Iqra**, a **Data Scientist & AI Engineer** from Karachi. I build end to en
   <img src="https://streak-stats.demolab.com?user=Iqranawaz-debug&theme=radical&hide_border=true&background=0d1117&ring=E100FF&fire=00C9FF&currStreakLabel=E100FF" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Iqranawaz-debug&bg_color=0d1117&color=E100FF&line=00C9FF&point=ffffff&area=true&hide_border=true" width="100%" />
-</p>
-
 <!-- 🐍 Snake eating my contributions (generated daily by .github/workflows/snake.yml) -->
 <p align="center">
   <picture>
